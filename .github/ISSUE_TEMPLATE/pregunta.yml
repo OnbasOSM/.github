@@ -1,0 +1,10 @@
+name: ❓ Pregunta
+description: Dubtes sobre com fer servir o autoallotjar Onbas
+labels: [question]
+body:
+  - type: textarea
+    id: pregunta
+    attributes:
+      label: Quina és la teva pregunta?
+    validations:
+      required: true

@@ -1,0 +1,39 @@
+name: 🐛 Error
+description: Alguna cosa no funciona com hauria
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Gràcies per informar-nos! Com més detalls, abans ho podrem arreglar.
+  - type: dropdown
+    id: transport
+    attributes:
+      label: Transport afectat
+      multiple: true
+      options: [Metro, Bus TMB, Bus AMB, Rodalies, FGC, Tram, Mapa / rutes, Altres]
+    validations:
+      required: true
+  - type: textarea
+    id: descripcio
+    attributes:
+      label: Què passa?
+      description: Descriu l'error i què esperaves que passés.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Passos per reproduir-ho
+      placeholder: |
+        1. Obre l'estació...
+        2. Toca...
+        3. Veus...
+  - type: input
+    id: dispositiu
+    attributes:
+      label: Dispositiu i versió
+      placeholder: "Ex.: Pixel 8, Android 15, Onbas 2.0.0"
+  - type: textarea
+    id: captures
+    attributes:
+      label: Captures de pantalla o registres

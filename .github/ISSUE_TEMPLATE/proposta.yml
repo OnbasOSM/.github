@@ -1,0 +1,21 @@
+name: ✨ Proposta
+description: Una idea o funcionalitat nova
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Quin problema resol?
+      placeholder: "Ex.: Quan canvio de Metro a Rodalies he d'obrir dues pantalles..."
+    validations:
+      required: true
+  - type: textarea
+    id: solucio
+    attributes:
+      label: Quina solució proposes?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives que has pensat
